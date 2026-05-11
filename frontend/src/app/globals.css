@@ -1,0 +1,69 @@
+@import "@photo-sphere-viewer/core/index.css";
+@import "@photo-sphere-viewer/markers-plugin/index.css";
+@import "@photo-sphere-viewer/gallery-plugin/index.css";
+@import "@photo-sphere-viewer/virtual-tour-plugin/index.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f7f5f0;
+  --foreground: #18201f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.master360-marker-dot {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: #c8732a;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgb(0 0 0 / 28%);
+}
+
+.master360-marker-panel {
+  max-width: 320px;
+  color: #18201f;
+}
+
+.master360-marker-panel h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.master360-marker-panel p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+.master360-marker-panel a {
+  display: inline-flex;
+  margin-top: 12px;
+  border-radius: 4px;
+  background: #184d47;
+  padding: 10px 12px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}

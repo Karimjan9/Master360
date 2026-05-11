@@ -1,5 +1,8 @@
 /vendor/
+backend/vendor/
 node_modules/
+frontend/.next/
+frontend/out/
 npm-debug.log
 yarn-error.log
 
@@ -17,6 +20,10 @@ public_html/hot
 
 storage/*.key
 .env
+backend/.env
+frontend/.env
+backend/database/*.sqlite
+storage-logs/
 Homestead.yaml
 Homestead.json
 /.vagrant
